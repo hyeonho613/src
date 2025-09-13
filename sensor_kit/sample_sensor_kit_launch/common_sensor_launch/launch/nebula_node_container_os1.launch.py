@@ -132,10 +132,10 @@ def launch_setup(context, *args, **kwargs):
     nodes.append(
         ComposableNode(
             package="pointcloud_preprocessor",
-            plugin="pointcloud_preprocessor::CropBoxFilterComponent",
+            plugin="pointcloud_preprocessor::CropBoxFilterComponent", 
             name="crop_box_filter_self",
             remappings=[
-                ("input", "/ouster/points"),
+                ("input", "/sensing/lidar/ouster/points"), # /sensing/lidar/ouster/points /ouster/points  JHH
                 ("output", "self_cropped/pointcloud_ex"),
             ],
             parameters=[cropbox_parameters],

@@ -569,7 +569,7 @@ TrajectoryPoints MotionVelocitySmootherNode::calcTrajectoryVelocity(
     return prev_output_;
   }
 
-  return output;
+  return output; // JHH output;
 }
 
 bool MotionVelocitySmootherNode::smoothVelocity(

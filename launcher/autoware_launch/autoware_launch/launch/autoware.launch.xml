@@ -36,12 +36,20 @@
   <!-- <arg name="pointcloud_map_file" default="ggm_modified_mgrs.pcd" description="pointcloud map file name"/>   -->
   
   <!--CU-->
-  <arg name="lanelet2_map_file" default="1234.osm" description="lanelet2 map file name"/>
-  <arg name="pointcloud_map_file" default="CSU_KAMO_V4.pcd" description="pointcloud map file name"/>
+  <!-- <arg name="lanelet2_map_file" default="vector_3.osm" description="lanelet2 map file name"/>
+  <arg name="pointcloud_map_file" default="points_3.pcd" description="pointcloud map file name"/> -->
 
-  <!--Parking-->
-  <!-- <arg name="lanelet2_map_file" default="CSU_KAMO_V9_Add_Parking.osm" description="lanelet2 map file name"/> -->
-  <!-- <arg name="pointcloud_map_file" default="cu_mgrs_v4.pcd" description="pointcloud map file name"/>  -->
+  <!-- vils -->
+  <!-- <arg name="lanelet2_map_file" default="katech.osm" description="lanelet2 map file name"/> -->
+  <!-- <arg name="lanelet2_map_file" default="katech_st.osm" description="lanelet2 map file name"/> -->
+  <!-- <arg name="pointcloud_map_file" default="katech.pcd" description="pointcloud map file name"/> -->
+  
+  <!-- HORG test -->
+  <!-- <arg name="lanelet2_map_file" default="HORG_st1.osm" description="lanelet2 map file name"/>  -->
+  <arg name="lanelet2_map_file" default="HORG_st2.osm" description="lanelet2 map file name"/>
+  <!--arg name="lanelet2_map_file" default="ass.osm" description="lanelet2 map file name"/>-->
+  <arg name="pointcloud_map_file" default="cu_mgrs_v4.pcd" description="pointcloud map file name"/> 
+
 
   <!--KATECH-->
   <!-- <arg name="lanelet2_map_file" default="KATECH_lanelet2.osm" description="lanelet2 map file name"/> -->

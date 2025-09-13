@@ -18,8 +18,8 @@
     twist_gate_dist: 10000.0
 
     # for process model
-    proc_stddev_yaw_c: 0.005
-    proc_stddev_vx_c: 10.0
+    proc_stddev_yaw_c: 0.005 #5.0 #0.005 JHH
+    proc_stddev_vx_c: 10.0 #100.0 #10.0 JHH
     proc_stddev_wz_c: 5.0
 
     # for diagnostics
